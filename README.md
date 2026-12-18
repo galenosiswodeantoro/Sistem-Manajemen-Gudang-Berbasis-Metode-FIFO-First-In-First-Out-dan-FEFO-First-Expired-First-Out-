@@ -63,7 +63,12 @@ python3 -m unittest discover tests -v            # jalankan test
 Permintaan melebihi stok akan **ditolak** (error) dan data tidak berubah.
 
 ## Anggota Kelompok
-- (isi nama & NIM)
+Galeno Siswodeantoro
+
+M. Naufal Afkar
+
+M. Fadhil Ramadhan
+
 
 ## Lisensi
 MIT
