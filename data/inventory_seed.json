@@ -1,0 +1,20 @@
+{
+  "batches": [
+    {
+      "batch_id": "B001",
+      "sku": "SUSU-UHT",
+      "product": "Susu UHT Full Cream 1L",
+      "entry_date": "2026-12-01",
+      "exp_date": "2027-05-15",
+      "qty": 50
+    },
+    {
+      "batch_id": "B002",
+      "sku": "SUSU-UHT",
+      "product": "Susu UHT Full Cream 1L",
+      "entry_date": "2026-12-10",
+      "exp_date": "2027-01-20",
+      "qty": 40
+    }
+  ]
+}
